@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Adnan | Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo"><span>&lt;</span>MalikAdnan<span>/&gt;</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="terminal-prompt">root@kali:~# ./introduce.sh</p>
+            <h1>Hi, I'm <span class="highlight">Malik Adnan</span></h1>
+            <h2 class="typing-container">I am a <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p class="hero-desc">
+                Passionate Cybersecurity Student specializing in Penetration Testing, Network Security, and Vulnerability Assessment. Securing digital assets one line of code at a time.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Labs</a>
+                <a href="#contact" class="btn secondary-btn">Hire / Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">01. <span>About Me</span></h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>
+                    Hello! I am <strong>Malik Adnan</strong>, an aspiring Cybersecurity Analyst and Ethical Hacker. Currently pursuing my studies in Cybersecurity, I spend my time learning how systems break so I can learn how to build them stronger.
+                </p>
+                <p>
+                    I actively practice on platforms like <strong>TryHackMe</strong> and <strong>Hack The Box</strong>, focusing on Linux privilege escalation, web application security (OWASP Top 10), and network traffic analysis.
+                </p>
+                <div class="stats">
+                    <div class="stat-box">
+                        <h3>50+</h3>
+                        <p>CTFs & Rooms Solved</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>10+</h3>
+                        <p>Security Tools Built</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>24/7</h3>
+                        <p>Learning Mindset</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-darker">
+        <h2 class="section-title">02. <span>Technical Arsenal</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fas fa-user-secret"></i>
+                <h3>Offensive Security</h3>
+                <p>Penetration Testing, Ethical Hacking, Metasploit, Burp Suite, SQL Injection, XSS.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Network Security</h3>
+                <p>Nmap, Wireshark, Firewalls, TCP/IP, Packet Analysis, VPNs, IDS/IPS.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-linux"></i>
+                <h3>OS & Environments</h3>
+                <p>Kali Linux, Ubuntu Server, Windows Active Directory, Bash Scripting, VirtualBox.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>Programming</h3>
+                <p>Python (Automation & Exploits), C++, HTML/CSS, JavaScript, SQL.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">03. <span>Security Projects</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-folder-open"></i>
+                    <div class="project-links">
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Python Network Scanner</h3>
+                <p>A custom lightweight ARP and port scanner built using Python and Scapy to detect active devices and open ports on a local network.</p>
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Scapy</span>
+                    <span>Networking</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-folder-open"></i>
+                    <div class="project-links">
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Password Strength & Hash Cracker</h3>
+                <p>A CLI tool that evaluates password entropy against common dictionary attacks and demonstrates MD5/SHA-256 hash cracking.</p>
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Cryptography</span>
+                    <span>Linux</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="fas fa-folder-open"></i>
+                    <div class="project-links">
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Web Vulnerability Lab</h3>
+                <p>A deliberately vulnerable web application created to demonstrate and patch OWASP Top 10 flaws like SQLi and Reflected XSS.</p>
+                <div class="tech-stack">
+                    <span>HTML/JS</span>
+                    <span>PHP</span>
+                    <span>OWASP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-darker">
+        <h2 class="section-title">04. <span>Establish Connection</span></h2>
+        <div class="contact-container">
+            <p class="contact-info">
+                Looking for an internship, collaboration on a CTF, or have a security query? Feel free to reach out directly via email or the form below.
+            </p>
+            <div class="direct-email">
+                <i class="fas fa-envelope"></i> 
+                <a href="mailto:malikadnan67363@gmail.com">malikadnan67363@gmail.com</a>
+                <button id="copy-email-btn" title="Copy Email"><i class="fas fa-copy"></i></button>
+                <span id="copy-msg">Copied!</span>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="name" placeholder="Your Name / Handle" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" rows="5" placeholder="Encrypted Message..." required></textarea>
+                <button type="submit" class="btn primary-btn">Transmit Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:malikadnan67363@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>Designed & Built by Malik Adnan &copy; 2026 | System Secure</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
